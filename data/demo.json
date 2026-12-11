@@ -1,0 +1,27 @@
+{
+  "businessName": "Brightleaf Goods & Services",
+  "industry": "General Small Business",
+  "currency": "USD",
+  "asOfDate": "2026-11-30",
+  "balanceSheet": {
+    "cashOnHand": 68500,
+    "accountsReceivable": 24200,
+    "inventoryAndOtherCurrentAssets": 18500,
+    "accountsPayable": 14800,
+    "shortTermDebt": 9500
+  },
+  "monthly": [
+    { "month": "2025-12", "revenue": 42000, "cogs": 17640, "payroll": 12500, "rentAndUtilities": 3800, "marketing": 2100, "otherOpex": 2400 },
+    { "month": "2026-01", "revenue": 36500, "cogs": 15695, "payroll": 12500, "rentAndUtilities": 3800, "marketing": 1800, "otherOpex": 2200 },
+    { "month": "2026-02", "revenue": 38200, "cogs": 16044, "payroll": 12500, "rentAndUtilities": 3800, "marketing": 1950, "otherOpex": 2150 },
+    { "month": "2026-03", "revenue": 44800, "cogs": 18368, "payroll": 12800, "rentAndUtilities": 3800, "marketing": 2400, "otherOpex": 2500 },
+    { "month": "2026-04", "revenue": 46100, "cogs": 18901, "payroll": 12800, "rentAndUtilities": 3800, "marketing": 2500, "otherOpex": 2350 },
+    { "month": "2026-05", "revenue": 49500, "cogs": 19800, "payroll": 13200, "rentAndUtilities": 3800, "marketing": 2700, "otherOpex": 2600 },
+    { "month": "2026-06", "revenue": 51200, "cogs": 20480, "payroll": 13200, "rentAndUtilities": 3950, "marketing": 2850, "otherOpex": 2550 },
+    { "month": "2026-07", "revenue": 47800, "cogs": 19598, "payroll": 13200, "rentAndUtilities": 3950, "marketing": 2400, "otherOpex": 2400 },
+    { "month": "2026-08", "revenue": 50400, "cogs": 20160, "payroll": 13500, "rentAndUtilities": 3950, "marketing": 2600, "otherOpex": 2500 },
+    { "month": "2026-09", "revenue": 53900, "cogs": 21560, "payroll": 13500, "rentAndUtilities": 3950, "marketing": 2900, "otherOpex": 2650 },
+    { "month": "2026-10", "revenue": 55600, "cogs": 22240, "payroll": 13800, "rentAndUtilities": 3950, "marketing": 3100, "otherOpex": 2700 },
+    { "month": "2026-11", "revenue": 58400, "cogs": 22776, "payroll": 13800, "rentAndUtilities": 3950, "marketing": 3250, "otherOpex": 2800 }
+  ]
+}
